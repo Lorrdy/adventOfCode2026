@@ -34,14 +34,12 @@ function solve2(input: string): number {
     counts.set(char, (counts.get(char) ?? 0) + 1);
   }
 
-  //Starting with 'r' because it's already there
-  let backwardsPattern = pattern.charAt(0);
-  for (let i = pattern.length; i > 0; i--) {
-    backwardsPattern += pattern.charAt(i);
-  }
+  //Starting with first char because it's already there
+  const backwardsPattern =
+    pattern.charAt(0) + pattern.slice(1).split("").reverse().join("");
 
   let sum = 0;
-  let lastChar = pattern.charAt(0);
+  let lastChar = backwardsPattern.charAt(0);
   for (let char of backwardsPattern) {
     if (counts.has(char)) {
       const amount = counts.get(char) ?? 1;
@@ -49,7 +47,6 @@ function solve2(input: string): number {
       lastChar = char;
     }
   }
-
   return sum;
 }
 

@@ -4,11 +4,11 @@ const test = toNumbers(loadFile("test.txt"));
 const input = toNumbers(loadFile("input.txt"));
 
 function solve1(input: number[]): number {
-  return 0;
+  return input[0];
 }
 
 function solve2(input: number[]): number {
-  return 0;
+  return input[0];
 }
 
 console.log("Solution 1");
