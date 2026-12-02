@@ -19,7 +19,7 @@ function getDistance(a: string, b: string): number {
 function solve1(input: string): number {
   let sum = 0;
   let lastChar = pattern.charAt(0);
-  for (let char of input[0]) {
+  for (let char of input) {
     const distance = getDistance(char, lastChar);
     sum += distance;
     lastChar = char;
