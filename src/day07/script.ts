@@ -119,13 +119,6 @@ function solveCoordinates(input: string[], target: string) {
   const importantCoords = getImportantCoords(parsedLines, target)
   const knownCoords: Map<string, [number, number]> = new Map()
 
-  console.log(importantCoords)
-  console.log(
-    parsedLines.get("HPNC"),
-    parsedLines.get("DNNBJ"),
-    parsedLines.get("X"),
-  )
-
   for (const position of importantCoords) {
     const positionData = parsedLines.get(position)
     if (positionData === undefined) {
@@ -141,9 +134,6 @@ function solveCoordinates(input: string[], target: string) {
           number,
           number,
         ]
-        if (fromPosition === undefined) {
-          console.log(positionData.name, positionData.type)
-        }
         positionCoords = [
           positionData.dx + fromPosition[0],
           positionData.dy + fromPosition[1],
