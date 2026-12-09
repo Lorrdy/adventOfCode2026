@@ -1,13 +1,13 @@
 import { loadFile, toNumbers } from "../helper.ts"
 
-const test = toNumbers(loadFile("test.txt"))
-const input = toNumbers(loadFile("input.txt"))
+const test = loadFile("test.txt")
+const input = loadFile("input.txt")
 
-function solve1(input: number[]): number {
+function solve1(input: string[]): number {
   return input[0]
 }
 
-function solve2(input: number[]): number {
+function solve2(input: string[]): number {
   return input[0]
 }
 
